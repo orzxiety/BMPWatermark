@@ -44,3 +44,6 @@ struct Bitmap {
 
 static_assert(sizeof(BitmapInfoHeader) == 40);
 static_assert(sizeof(Pixel) == 3);
+
+ReadError Read(std::ifstream& file, Bitmap& out);
+WriteError Write(std::ofstream& file, Bitmap& in);
